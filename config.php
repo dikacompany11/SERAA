@@ -17,7 +17,7 @@ define('LOCAL_IP', '192.168.1.4');
 
 // Domain hosting kamu (tanpa slash di akhir)
 // Contoh: 'https://admin.serabooster.com'
-define('HOSTING_DOMAIN', 'https://yourdomain.com');
+define('HOSTING_DOMAIN', 'https://seraa-production.up.railway.app');
 
 // Subfolder (kalau ada, contoh: '/sera-booster/api')
 // Kalau langsung di root hosting, isi: '/api'
