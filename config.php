@@ -44,6 +44,7 @@ define('ALLOWED_ORIGINS', [
     'http://localhost',
     'http://127.0.0.1',
     'http://192.168.1.2',
+    'https://seraa-production.up.railway.app',
     HOSTING_DOMAIN,
     'file://', // untuk WebView Android
     null,      // Android native HTTP
