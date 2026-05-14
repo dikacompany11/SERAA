@@ -9,7 +9,7 @@
 //  - 'local'   = pakai XAMPP, ganti IP_ADDRESS
 //  - 'hosting' = upload ke hosting, ganti DOMAIN
 // ================================================
-define('MODE', 'local');
+define('MODE', 'hosting');
 
 // IP PC kamu (cek via ipconfig di CMD)
 // Contoh: '192.168.1.5', '192.168.0.100'
